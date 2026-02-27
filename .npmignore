@@ -1,0 +1,7 @@
+opencode-agent-optimizer.ts
+opencode-agent-optimizer.test.ts
+*.test.ts
+*.test.js
+.gitignore
+.DS_Store
+*.log

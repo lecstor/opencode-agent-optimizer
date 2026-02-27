@@ -1,0 +1,34 @@
+{
+  "name": "opencode-agent-optimizer",
+  "version": "0.1.0",
+  "description": "Analyze OpenCode log files to optimize model and agent configurations for cost savings",
+  "type": "module",
+  "bin": {
+    "opencode-agent-optimizer": "./dist/opencode-agent-optimizer.js"
+  },
+  "files": [
+    "dist/"
+  ],
+  "scripts": {
+    "build": "bun build ./opencode-agent-optimizer.ts --target=node --format=esm --outfile=dist/opencode-agent-optimizer.js",
+    "test": "bun test"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "opencode",
+    "agent",
+    "llm",
+    "optimizer",
+    "cost",
+    "model",
+    "analyzer"
+  ],
+  "author": "Jason Cabot",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jasoncabot-ms/opencode-agent-optimizer"
+  }
+}
